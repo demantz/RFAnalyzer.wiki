@@ -2,11 +2,13 @@
 
 
 1. List of android devices which sucessfully reported with RFAnalyzer, HackRF or RTL-SDR:
-   (please add your phone if its not listet already)
+   (please add your phone if its not listed already)
 
    Community reported known good host devices:
    - Nexus 5
+   - Nexus 7 (2012)
    - Samsung N3 NEO
+   - Samsung Galaxy Nexus
    - ASUS Transformer prime (TF201)
    - ...
 
