@@ -1,10 +1,9 @@
 **Welcome to the RFAnalyzer wiki!**
 
-List of android devices which sucessfully reported with RFAnalyzer, HackRF or RTL-SDR:
-# _(please add your phone if its not listet already)_
+1. List of android devices which sucessfully reported with RFAnalyzer, HackRF or RTL-SDR:
+   (please add your phone if its not listet already)
 
 **Community reported known good host devices:**
-#  (means no external hardware like ext powered USBhub needed)
 - Nexus 5
 - Samsung N3 NEO
 - ASUS Transformer prime (TF201)
