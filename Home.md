@@ -1,13 +1,14 @@
-Welcome to the RFAnalyzer wiki!
+**Welcome to the RFAnalyzer wiki!**
 
-List of Android Devices which sucessfully reported with RFAnalyzer:
-(please add you phone if its not listet already:)
+List of android devices which sucessfully reported with RFAnalyzer, HackRF or RTL-SDR:
+# _(please add your phone if its not listet already)_
 
-**tested known good devices (no external hardware like powered USBhub needed)**
+**Community reported known good host devices:**
+#  (means no external hardware like ext powered USBhub needed)
 - Nexus 5
 - Samsung N3 NEO
 - ASUS Transformer prime (TF201)
 
-**mobile devices with known problems:**
+**Devices with known problems:**
 - Nexus 4 (lack of USB power, no OTG support in stock kernel)
-- Nexus 9 (please add details)
+- Nexus 9 (please add details!)
