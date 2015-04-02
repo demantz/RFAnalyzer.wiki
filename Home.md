@@ -6,7 +6,7 @@
 
    Community reported known good host devices:
    - Nexus 5
-   - Nexus 7 (2012)
+   - Nexus 7 (2012 and 2013)
    - Samsung N3 NEO
    - Samsung Galaxy Nexus
    - ASUS Transformer prime (TF201)
