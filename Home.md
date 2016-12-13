@@ -10,6 +10,7 @@
    - Samsung N3 NEO
    - Samsung Galaxy Nexus
    - ASUS Transformer prime (TF201)
+   - OnePlus 2
    - ...
 
    Devices with known problems:
