@@ -12,6 +12,7 @@
    - ASUS Transformer prime (TF201)
    - OnePlus One
    - OnePlus 2
+   - Moto G Power 2020
    - ...
 
    Devices with known problems:
